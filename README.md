@@ -1,5 +1,11 @@
-# Andrew Moss — Portfolio
+# Andrew Moss — Personal site
 
-The source for [greyskrene.github.io](https://greyskrene.github.io/), a static portfolio covering AI automation, developer tooling, private product case studies, and open-source work.
+The source for [andrewmoss.click](https://andrewmoss.click/), hosted with GitHub Pages.
 
-The site uses plain HTML, CSS, and JavaScript so it remains fast, portable, and easy to audit.
+## Structure
+
+- `/` — domain home and directory
+- `/portfolio/` — professional portfolio covering AI automation, developer tooling, private product case studies, and open-source work
+- Future standalone pages can be added as sibling directories, such as `/projects/example/`.
+
+The site uses plain HTML, CSS, and JavaScript so it remains fast, portable, and easy to audit. GitHub Pages publishes directly from `main`; no build workflow is required.

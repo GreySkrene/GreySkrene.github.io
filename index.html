@@ -5,137 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Andrew Moss builds dependable AI automation, developer tools, and local-first software.">
   <meta name="theme-color" content="#0b1020">
-  <meta property="og:title" content="Andrew Moss — AI Automation & Developer Tools">
-  <meta property="og:description" content="Evidence-driven engineering for CI, AI automation, and local-first products.">
+  <meta property="og:title" content="Andrew Moss — Engineering & Product Work">
+  <meta property="og:description" content="The home of Andrew Moss's portfolio and public software projects.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://greyskrene.github.io/">
-  <title>Andrew Moss — AI Automation & Developer Tools</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <meta property="og:url" content="https://andrewmoss.click/">
+  <link rel="canonical" href="https://andrewmoss.click/">
+  <link rel="icon" href="/portfolio/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Andrew Moss — Engineering & Product Work</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Andrew Moss, home"><span aria-hidden="true">AM</span> Andrew Moss</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Open navigation</span><span></span><span></span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="#impact">Impact</a>
-        <a href="#products">Products</a>
-        <a href="#open-source">Open source</a>
-        <a class="nav-contact" href="#contact">Contact</a>
-      </div>
+  <header>
+    <nav class="shell" aria-label="Primary navigation">
+      <a class="brand" href="/"><span aria-hidden="true">AM</span> Andrew Moss</a>
+      <div><a href="https://github.com/GreySkrene" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/andrew-moss-cs/" rel="noreferrer">LinkedIn</a></div>
     </nav>
   </header>
-
-  <main id="main">
-    <section class="hero shell" id="top">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> AI automation · CI engineering · local-first software</p>
-        <h1>I build systems that make ambitious software <em>safer to ship.</em></h1>
-        <p class="lede">I’m Andrew Moss, an engineer who turns difficult workflows into dependable tools—from AI-assisted code review and self-healing CI to private, evidence-backed products.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#impact">Explore the work</a>
-          <a class="button secondary" href="mailto:mossandrew489@gmail.com">Start a conversation</a>
-        </div>
-      </div>
-      <aside class="hero-console reveal" aria-label="Engineering focus">
-        <div class="console-bar"><span></span><span></span><span></span><small>shipping-system.log</small></div>
-        <div class="console-body">
-          <p><span class="prompt">01</span><strong>Find the signal</strong><small>Measure the failure, risk, or friction first.</small></p>
-          <p><span class="prompt">02</span><strong>Build the control loop</strong><small>Automate the repeatable work. Keep judgment visible.</small></p>
-          <p><span class="prompt">03</span><strong>Leave evidence</strong><small>Make every decision inspectable and recoverable.</small></p>
-          <div class="console-status"><span></span> Human control preserved</div>
-        </div>
-      </aside>
+  <main id="main" class="shell">
+    <section class="intro">
+      <p class="eyebrow"><span></span> andrewmoss.click</p>
+      <h1>Engineering, products, and work built to last.</h1>
+      <p class="lede">I’m Andrew Moss. I build dependable AI automation, developer tools, and local-first software. This is the home for my public work on the web.</p>
     </section>
-
-    <section class="impact section shell" id="impact">
-      <div class="section-heading reveal">
-        <p class="kicker">Selected impact</p>
-        <h2>Automation measured by what it changes.</h2>
-        <p>Production systems built at Redo across more than five product lines.</p>
-      </div>
-      <div class="metrics reveal">
-        <article><strong>High 70s%</strong><span>of thousands of AI review comments led to code changes</span></article>
-        <article><strong>~1 in 400</strong><span>auto-approved merged PRs were later linked to an issue</span></article>
-        <article><strong>50%+</strong><span>improvement in failing-test runtime</span></article>
-        <article><strong>≤30 min</strong><span>scheduled review wait, reduced from roughly two hours</span></article>
-      </div>
-      <div class="systems-grid">
-        <article class="system-card reveal">
-          <p class="number">01 / Review intelligence</p>
-          <h3>Danger Sense</h3>
-          <p>AI-assisted PR risk scoring and review routing that directs human attention toward the changes that deserve it.</p>
-          <ul><li>Risk-aware review decisions</li><li>Measured against downstream outcomes</li><li>Built for real engineering throughput</li></ul>
-        </article>
-        <article class="system-card reveal">
-          <p class="number">02 / Recovery systems</p>
-          <h3>CI Orchestrator</h3>
-          <p>An event-driven system that classifies CI failures and routes repair work to specialist agents.</p>
-          <ul><li>Auditable pull requests</li><li>Escalation to on-call through Slack</li><li>Repair evidence stays inspectable</li></ul>
-        </article>
-        <article class="system-card reveal">
-          <p class="number">03 / Test leverage</p>
-          <h3>AI Test Generation</h3>
-          <p>A daily PR scanner that prioritizes changed behavior, generates candidate tests, and verifies them before review.</p>
-          <ul><li>Approximately one FTE of workload avoided</li><li>Tests grounded in code changes</li><li>Verification before handoff</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="products section" id="products">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <p class="kicker">Private product development</p>
-          <h2>Products with a point of view.</h2>
-          <p>These case studies show product direction and execution while the source remains private.</p>
-        </div>
-        <article class="feature reveal">
-          <div class="feature-image portrait"><img src="assets/images/augusto-results.png" alt="Augusto ranked restaurant results interface" loading="lazy"></div>
-          <div class="feature-copy"><p class="tag">Local-first consumer app</p><h3>Augusto</h3><p class="feature-lede">A restaurant decision companion that helps one person—or a whole table—move from “where should we eat?” to a choice they can feel good about.</p><dl><div><dt>Problem</dt><dd>Restaurant search gives people more options, not a shared decision.</dd></div><div><dt>Approach</dt><dd>Nearby discovery, personal or pass-the-device swiping, match results, a restaurant library, and a meal journal.</dd></div><div><dt>Trust model</dt><dd>Ratings, preferences, photos, rounds, and backups stay in local SQLite storage.</dd></div></dl><p class="status"><span></span> Working local application · source private</p></div>
-        </article>
-        <article class="feature reverse reveal">
-          <div class="feature-image landscape"><img src="assets/images/galileo-knowledge.png" alt="Galileo evidence-backed knowledge cards interface" loading="lazy"></div>
-          <div class="feature-copy"><p class="tag">Knowledge infrastructure</p><h3>Galileo</h3><p class="feature-lede">A local-first wiki generator that turns long-form fiction into reviewable, citation-backed knowledge.</p><dl><div><dt>Problem</dt><dd>Large fictional worlds are difficult to search without losing chronology, provenance, or spoiler boundaries.</dd></div><div><dt>Approach</dt><dd>Extract temporal cards, claims, and relationships; attach citations and confidence; accept or reject the result.</dd></div><div><dt>Product principle</dt><dd>Uncertainty is visible. Every generated fact can be traced back to source evidence.</dd></div></dl><p class="status"><span></span> Active private development</p></div>
-        </article>
-        <div class="compact-projects">
-          <article class="compact-card reveal"><p class="tag">Agent coordination</p><h3>Alexander</h3><p>A local coordinator for supervised coding-agent work: bounded sessions, delegated leads, independent review, and human approval supported by inspectable evidence.</p><p class="status"><span></span> Experimental private prototype</p></article>
-          <article class="compact-card reveal"><p class="tag">Game development</p><h3>Achilles / Zearth</h3><p>A mission-based miniature-3D action RPG prototype exploring combat, camp, and mission loops in Godot—with asset provenance and engine decisions treated as engineering evidence.</p><p class="status"><span></span> Private engine-decision prototype</p></article>
-          <article class="compact-card reveal"><p class="tag">Codex tooling</p><h3>Astrolab</h3><p>A portable collection of custom Codex skills with a Windows launcher for inspecting, comparing, and installing a carefully maintained local toolkit.</p><p class="status"><span></span> Private developer tool</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="open-source section shell" id="open-source">
-      <div class="section-heading reveal">
-        <p class="kicker">Open source & public work</p>
-        <h2>Built in the open.</h2>
-        <p>Projects where the source, experiments, and direction are available to explore.</p>
-      </div>
-      <div class="oss-grid">
-        <article class="oss-card oss-feature reveal"><div class="oss-shot"><img src="assets/images/angor-library.png" alt="Angor avatar asset library interface" loading="lazy"></div><div><p class="tag">Embodied AI workshop</p><h3>Angor</h3><p>A local-first workshop for persistent embodied AI characters—avatar generation, asset review, voice previews, and tightly bounded actions in one inspectable workspace.</p><a href="https://github.com/GreySkrene/Angor" target="_blank" rel="noreferrer">Explore the repository <span aria-hidden="true">↗</span></a></div></article>
-        <article class="oss-card reveal"><p class="tag">Local music library</p><h3>Sirena</h3><p>A source-available Windows music player with organization, collections, discovery, backups, and optional private Telegram control.</p><a href="https://github.com/GreySkrene/Sirena" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></article>
-        <article class="oss-card reveal"><p class="tag">Family preparedness</p><h3>Project NOMAD</h3><p>A source-first emergency workstation combining offline knowledge, maps, manuals, local tools, and readiness planning.</p><a href="https://github.com/GreySkrene/project-nomad" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></article>
-        <article class="oss-card reveal"><p class="tag">Self-hosted speech</p><h3>Chatterbox TTS Server</h3><p>Voice cloning and long-form speech generation with persistent jobs, OpenAI-compatible APIs, and multiple hardware paths.</p><a href="https://github.com/GreySkrene/Chatterbox-TTS-Server-Multi-Processing-Optimized" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></article>
-      </div>
-    </section>
-
-    <section class="principles section">
-      <div class="shell principles-inner reveal">
-        <div><p class="kicker">How I work</p><h2>Useful automation earns trust.</h2></div>
-        <div class="principle-list"><p><strong>Local when it matters.</strong><span>Private data and durable state should stay under the user’s control.</span></p><p><strong>Evidence over theater.</strong><span>Claims, decisions, and automated work should be inspectable.</span></p><p><strong>Humans keep authority.</strong><span>Automation removes toil without hiding consequential choices.</span></p></div>
+    <section class="directory" aria-labelledby="directory-title">
+      <div class="section-label"><p>Explore</p><h2 id="directory-title">Sites on this domain</h2></div>
+      <a class="site-card" href="/portfolio/">
+        <div><p class="card-label">Professional work</p><h3>Portfolio</h3><p>Production impact, private product case studies, open-source projects, and the principles behind the work.</p></div>
+        <span aria-hidden="true">01</span>
+      </a>
+      <div class="future-card">
+        <p class="card-label">A home that can grow</p>
+        <p>Future tools, project pages, and experiments can live in their own directories without changing the portfolio URL.</p>
       </div>
     </section>
   </main>
-
-  <footer id="contact">
-    <div class="shell footer-inner">
-      <div><p class="kicker">Let’s build something dependable</p><h2>Have a hard workflow worth simplifying?</h2><a class="email" href="mailto:mossandrew489@gmail.com">mossandrew489@gmail.com</a></div>
-      <div class="footer-links"><a href="https://github.com/GreySkrene" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/andrew-moss-cs/" target="_blank" rel="noreferrer">LinkedIn</a><a href="#top">Back to top</a></div>
-    </div>
-    <div class="shell copyright"><span>© <span id="year">2026</span> Andrew Moss</span><span>Built with plain HTML, CSS, and JavaScript.</span></div>
-  </footer>
+  <footer class="shell"><span>© 2026 Andrew Moss</span><a href="mailto:mossandrew489@gmail.com">mossandrew489@gmail.com</a></footer>
 </body>
 </html>
