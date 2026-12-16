@@ -2,6 +2,10 @@
 
 The source for [andrewmoss.click](https://andrewmoss.click/), hosted with GitHub Pages.
 
+## Portfolio
+
+**[Open the professional portfolio →](https://andrewmoss.click/portfolio/)**
+
 ## Structure
 
 - `/` — domain home and directory
