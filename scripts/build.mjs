@@ -35,4 +35,9 @@ for (const file of previous.filter(path => safeAsset(path) && !next.includes(pat
   await unlink(resolve(destination, file)).catch(e => { if (e.code !== 'ENOENT') throw e; });
 }
 await writeFile(manifest, JSON.stringify(next, null, 2) + '\n');
+// Stable self-hosted font URLs for the independent landing and 404 pages.
+await mkdir(resolve(root, 'assets/fonts'), { recursive: true });
+for (const font of ['manrope', 'cormorant-garamond']) {
+  await copyFile(resolve(root, `node_modules/@fontsource-variable/${font}/files/${font}-latin-wght-normal.woff2`), resolve(root, `assets/fonts/${font}.woff2`));
+}
 console.log(`Prepared ${next.length} production files in portfolio/. Domain configuration unchanged.`);

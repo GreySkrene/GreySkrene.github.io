@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="140" y1="130" x2="540" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#7b6999"/><stop offset=".16" stop-color="#e7def6"/><stop offset=".28" stop-color="#fff"/><stop offset=".41" stop-color="#b4a2cf"/><stop offset=".57" stop-color="#75628f"/><stop offset=".72" stop-color="#e5dbf4"/><stop offset=".87" stop-color="#fcfaff"/><stop offset="1" stop-color="#a38cbb"/></linearGradient>
+    <linearGradient id="edge" x1="180" y1="170" x2="530" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".35" stop-color="#faf7ff"/><stop offset=".65" stop-color="#7f6c9e"/><stop offset="1" stop-color="#d3c6e6"/></linearGradient>
+    <radialGradient id="bead" cx=".28" cy=".24" r=".85"><stop stop-color="#fff"/><stop offset=".18" stop-color="#d3c5f5"/><stop offset=".42" stop-color="#9980c7"/><stop offset=".76" stop-color="#67478e"/><stop offset="1" stop-color="#c4b2e0"/></radialGradient>
+    <radialGradient id="shadow"><stop stop-color="#6f5689" stop-opacity=".2"/><stop offset="1" stop-color="#6f5689" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="350" cy="615" rx="235" ry="42" fill="url(#shadow)"/>
+  <g transform="rotate(-28 350 330)">
+    <ellipse cx="350" cy="330" rx="167" ry="235" stroke="#b9a8cf" stroke-width="64"/>
+    <ellipse cx="350" cy="330" rx="168" ry="235" stroke="url(#metal)" stroke-width="60"/>
+    <ellipse cx="350" cy="330" rx="197" ry="264" stroke="url(#edge)" stroke-width="2"/>
+    <ellipse cx="350" cy="330" rx="137" ry="205" stroke="url(#edge)" stroke-width="2"/>
+  </g>
+  <ellipse cx="350" cy="352" rx="295" ry="84" transform="rotate(-24 350 352)" stroke="#987fb4" stroke-width="2"/>
+  <circle cx="591" cy="227" r="35" fill="url(#bead)"/>
+  <circle cx="576" cy="213" r="5" fill="#fff" opacity=".8"/>
+</svg>
